@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "z3Nfm72PTQJlxNLROfqrrbT8aFdwcgdq+McoWQfXk170u1/9Tmd2zKfVWnYEMvZbxNcflzUcG2huTHEfALjfyg==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\algot.mellblom\\source\\repos\\Plis work\\Plis work\\Plis work.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\algot.mellblom\\.nuget\\packages\\sixlabors.imagesharp\\3.1.11\\sixlabors.imagesharp.3.1.11.nupkg.sha512"
+  ],
+  "logs": []
+}

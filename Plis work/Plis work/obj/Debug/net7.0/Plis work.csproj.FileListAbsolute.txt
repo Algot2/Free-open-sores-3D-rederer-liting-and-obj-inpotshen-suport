@@ -1,0 +1,17 @@
+C:\Users\algot.mellblom\source\repos\Plis work\Plis work\obj\Debug\net7.0\Plis work.csproj.AssemblyReference.cache
+C:\Users\algot.mellblom\source\repos\Plis work\Plis work\obj\Debug\net7.0\Plis work.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\algot.mellblom\source\repos\Plis work\Plis work\obj\Debug\net7.0\Plis work.AssemblyInfoInputs.cache
+C:\Users\algot.mellblom\source\repos\Plis work\Plis work\obj\Debug\net7.0\Plis work.AssemblyInfo.cs
+C:\Users\algot.mellblom\source\repos\Plis work\Plis work\obj\Debug\net7.0\Plis work.csproj.CoreCompileInputs.cache
+C:\Users\algot.mellblom\source\repos\Plis work\Plis work\bin\Debug\net7.0\Plis work.exe
+C:\Users\algot.mellblom\source\repos\Plis work\Plis work\bin\Debug\net7.0\Plis work.deps.json
+C:\Users\algot.mellblom\source\repos\Plis work\Plis work\bin\Debug\net7.0\Plis work.runtimeconfig.json
+C:\Users\algot.mellblom\source\repos\Plis work\Plis work\bin\Debug\net7.0\Plis work.dll
+C:\Users\algot.mellblom\source\repos\Plis work\Plis work\bin\Debug\net7.0\Plis work.pdb
+C:\Users\algot.mellblom\source\repos\Plis work\Plis work\bin\Debug\net7.0\SixLabors.ImageSharp.dll
+C:\Users\algot.mellblom\source\repos\Plis work\Plis work\obj\Debug\net7.0\Plis work.csproj.CopyComplete
+C:\Users\algot.mellblom\source\repos\Plis work\Plis work\obj\Debug\net7.0\Plis work.dll
+C:\Users\algot.mellblom\source\repos\Plis work\Plis work\obj\Debug\net7.0\refint\Plis work.dll
+C:\Users\algot.mellblom\source\repos\Plis work\Plis work\obj\Debug\net7.0\Plis work.pdb
+C:\Users\algot.mellblom\source\repos\Plis work\Plis work\obj\Debug\net7.0\Plis work.genruntimeconfig.cache
+C:\Users\algot.mellblom\source\repos\Plis work\Plis work\obj\Debug\net7.0\ref\Plis work.dll
